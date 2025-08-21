@@ -19,7 +19,7 @@ def printLyrics():
         ("That this is me trying", 0.09, 1.5),
         ("I just wanted you to know", 0.09, 1.0),
         ("That this is me trying", 0.09, 2.0),
-        ("At least I'm trying", 0.5,0.0),
+        ("At least I'm trying", 0.15, 1.0),
 
     ]
 
